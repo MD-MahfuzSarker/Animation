@@ -16,6 +16,10 @@ There are no dependencies or build steps. Open the project in a browser and choo
 - Honors the browser's reduced-motion preference
 - Keeps uploaded photos local to the browser
 
+## Run Easily 
+
+### [Tap Here](https://md-mahfuzsarker.github.io/Animation/) 
+
 ## Run locally
 
 The app can be opened directly from `index.html`, but a local web server is recommended:
