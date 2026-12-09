@@ -16,9 +16,9 @@ There are no dependencies or build steps. Open the project in a browser and choo
 - Honors the browser's reduced-motion preference
 - Keeps uploaded photos local to the browser
 
-## Run Easily 
+## Run Easily
 
-### [Tap Here](https://md-mahfuzsarker.github.io/Animation/) 
+### <a href="https://md-mahfuzsarker.github.io/Animation/" target="_blank">Tap Here</a>
 
 ## Run locally
 
