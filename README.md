@@ -1,4 +1,4 @@
-# Animated ASCII Portrait
+# Animated Portrait
 
 An interactive browser-based portrait renderer that turns a photo into a full-screen scene made from ASCII characters. It includes a camera-style reveal, breathing and hair motion, blinking and cursor-tracking eyes, drifting particles, film grain, spotlight effects, and click ripples.
 
