@@ -18,7 +18,7 @@ There are no dependencies or build steps. Open the project in a browser and choo
 
 ## Run Easily
 
-### <a href="https://md-mahfuzsarker.github.io/Animation/" target="_blank">Tap Here</a>
+### <a href="https://md-mahfuzsarker.github.io/Animation/" target="_blank" rel="noopener noreferrer">Tap Here</a>
 
 ## Run locally
 
